@@ -1,4 +1,4 @@
-# [[Home|TJG WIKI]]
+# [[Home|Home]]
 
 # 📁 Components
  - [[Input|Components/Input]]

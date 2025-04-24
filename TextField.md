@@ -17,7 +17,7 @@
 | 그 외 | ... | ... | 기본 `input`, `textarea`와 동일 |
 
 ## UI 테스트
-<img width="837" alt="image" src="https://github.com/user-attachments/assets/67132a69-24e2-4991-b2e5-edc0467a3b56" />
+<img width="743" alt="image" src="https://github.com/user-attachments/assets/9db83548-e6c6-4ae5-bf3d-c9558bdeaff8" />
 
 
 

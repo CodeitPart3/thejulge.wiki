@@ -1,8 +1,12 @@
 # [[Home|Home]]
 
 # 📁 Components
- - [[Input]]
  - [[Button]]
+ - [[Input]]
+ - [[Table]]
+ - [[Pagination]]
+ - [[Select]]
+ - [[Post]]
  - [[Button]]
  - [[Button]]
  - [[Button]]

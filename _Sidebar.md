@@ -5,7 +5,7 @@
  - [[Table]]
  - [[Pagination]]
  - ✅ [[Button]]
- - [[Input]]
+ - [[TextField]]
  - [[Select]]
  - [[Post]]
  - [[PostList]]

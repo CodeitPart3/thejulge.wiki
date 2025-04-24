@@ -19,5 +19,20 @@
 ## UI 테스트
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/9db83548-e6c6-4ae5-bf3d-c9558bdeaff8" />
 
+## 사용 예시
+<img width="743" alt="image" src="https://github.com/user-attachments/assets/5fc5ae49-ac67-41e0-9acd-22a33f1f5d7b" />
 
+```ts
+<div className="flex flex-col gap-4 flex-1">
+  <h3>✅ size="lg"</h3>
+  <TextField type="text" placeholder="입력" />
+  <br />
+</div>
+
+<div className="flex flex-col gap-4 flex-1">
+  <h3>✅ size="sm"</h3>
+  <TextField type="text" label="이메일" placeholder="입력" size="sm" />
+  <br />
+</div>
+```
 

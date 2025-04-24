@@ -1,13 +1,14 @@
 # [[Home|Home]]
 
 # 📁 Components
- - [[Button]]
- - [[Input]]
+
  - [[Table]]
  - [[Pagination]]
+ - [[Button]]
+ - [[Input]]
  - [[Select]]
  - [[Post]]
- - [[Button]]
- - [[Button]]
- - [[Button]]
- - [[Button]]
+ - [[PostList]]
+ - [[Modal]]
+ - [[Toast]]
+ - [[Dropdown]]

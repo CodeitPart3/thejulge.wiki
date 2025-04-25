@@ -8,16 +8,17 @@
 
 | 이름            | 타입    | 필수 | 설명 |
 |-----------------|---------|------|------|
+| `name`        | string  | ✅    | 가게 이름 |
+| `imageUrl`    | string  | ✅    | 이미지 URL |
+| `address1`    | string  | ✅    | 가게 주소 |
+| `originalHourlyPay` | number | ✅ | 기존 시급 (시급 변동률 계산에 사용) |
+| `link`        | string  | ✅    | 상세 페이지로 이동할 링크 |
 | `hourlyPay`     | number  | ✅    | 현재 시급 |
 | `startsAt`      | string  | ✅    | 시작 시간 (ISO 형식) |
 | `workhour`      | number  | ✅    | 근무 시간 (단위: 시간) |
 | `closed`        | boolean | ✅    | 마감 여부 |
 | `shop`          | object  | ✅    | 가게 정보 객체 |
-| └ `name`        | string  | ✅    | 가게 이름 |
-| └ `imageUrl`    | string  | ✅    | 이미지 URL |
-| └ `address1`    | string  | ✅    | 가게 주소 |
-| └ `originalHourlyPay` | number | ✅ | 기존 시급 (시급 변동률 계산에 사용) |
-| └ `link`        | string  | ✅    | 상세 페이지로 이동할 링크 |
+
 
 ---
 
@@ -35,17 +36,15 @@
 
 ```ts
 <Post
+  name: "도토리식당"
+  imageUrl: "/images/shop.png"
+  address1: "서울시 송파구"
+  originalHourlyPay: 10000
+  link: `/notices/123/employer`
   hourlyPay={15000}
   startsAt="2026-06-03T00:00:00"
   workhour={3}
   closed={false}
-  shop={{
-    name: "도토리식당",
-    imageUrl: "/images/shop.png",
-    address1: "서울시 송파구",
-    originalHourlyPay: 10000,
-    link: `/notices/123/employer`,
-  }}
 />
 ```
 
@@ -54,17 +53,15 @@
 
 ```ts
 <Post
+  name: "도토리식당"
+  imageUrl: "/images/shop.png"
+  address1: "서울시 송파구"
+  originalHourlyPay: 10000
+  link: `/notices/123/employer`
   hourlyPay={15000}
   startsAt="2023-06-03T00:00:00"
   workhour={3}
   closed={false}
-  shop={{
-    name: "도토리식당",
-    imageUrl: "/images/shop.png",
-    address1: "서울시 송파구",
-    originalHourlyPay: 10000,
-    link: `/notices/123/employer`,
-  }}
 />
 ```
 
@@ -73,17 +70,15 @@
 
 ```ts
 <Post
+  name: "도토리식당"
+  imageUrl: "/images/shop.png"
+  address1: "서울시 송파구"
+  originalHourlyPay: 10000
+  link: `/notices/123/employer`
   hourlyPay={15000}
   startsAt="2023-06-03T00:00:00"
   workhour={3}
   closed={true}
-  shop={{
-    name: "도토리식당",
-    imageUrl: "/images/shop.png",
-    address1: "서울시 송파구",
-    originalHourlyPay: 10000,
-    link: `/notices/123/employer`,
-  }}
 />
 ```
 

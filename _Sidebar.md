@@ -9,6 +9,7 @@
  - [[Select]]
  - [[Post]]
  - [[PostList]]
+ - [[PostCard]]
  - [[Modal]]
  - [[Toast]]
  - [[Dropdown]]

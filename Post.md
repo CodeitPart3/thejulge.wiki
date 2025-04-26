@@ -27,7 +27,7 @@
 
 ---
 
-## 🧾 예시
+## 🧾 사용 예시
 ### [PC/Tablet과 mobile]
 <img width="312" alt="image" src="https://github.com/user-attachments/assets/d87359cd-ddd7-4d54-a168-5573c8dd7fa7" />
 <img width="171" alt="image" src="https://github.com/user-attachments/assets/9218b42f-d390-4682-bc1a-6fa1c766f100" />

@@ -8,6 +8,7 @@ Welcome to the thejulge wiki!
  - [[Select]]
  - [[Post]]
  - [[PostList]]
+ - [[PostCard]]
  - [[Modal]]
  - [[Toast]]
  - [[Dropdown]]

@@ -17,8 +17,6 @@
 | `startsAt`      | string  | ✅    | 시작 시간 (ISO 형식) |
 | `workhour`      | number  | ✅    | 근무 시간 (단위: 시간) |
 | `closed`        | boolean | ✅    | 공고 마감 여부 |
-| `shop`          | object  | ✅    | 가게 정보 객체 |
-
 
 ---
 

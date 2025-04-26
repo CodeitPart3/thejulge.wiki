@@ -11,12 +11,12 @@
 | `name`        | string  | ✅    | 가게 이름 |
 | `imageUrl`    | string  | ✅    | 이미지 URL |
 | `address1`    | string  | ✅    | 가게 주소 |
-| `originalHourlyPay` | number | ✅ | 기존 시급 (시급 변동률 계산에 사용) |
-| `link`        | string  | ✅    | 상세 페이지로 이동할 링크 |
+| `originalHourlyPay` | number | ✅ | 기존 시급 (시급 변동률 계산용) |
+| `link`        | string  | ✅    | 공고 상세 페이지 링크 |
 | `hourlyPay`     | number  | ✅    | 현재 시급 |
 | `startsAt`      | string  | ✅    | 시작 시간 (ISO 형식) |
 | `workhour`      | number  | ✅    | 근무 시간 (단위: 시간) |
-| `closed`        | boolean | ✅    | 마감 여부 |
+| `closed`        | boolean | ✅    | 공고 마감 여부 |
 | `shop`          | object  | ✅    | 가게 정보 객체 |
 
 

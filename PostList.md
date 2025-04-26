@@ -44,7 +44,7 @@
 <img src="https://github.com/user-attachments/assets/17a058a4-92f3-4ab5-ae45-c85bed27b16c" width="351"/>
 
 ```tsx
-import { PostList } from "./PostList";
+import { Post } from "./Post";
 
 const mockPosts = [
     {
@@ -86,4 +86,4 @@ const mockPosts = [
     ...
   ];
 
-<PostList posts={posts} />
+<Post posts={posts} />

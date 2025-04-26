@@ -44,46 +44,46 @@
 <img src="https://github.com/user-attachments/assets/17a058a4-92f3-4ab5-ae45-c85bed27b16c" width="351"/>
 
 ```tsx
-import { Post } from "./Post";
+import { PostList } from "./PostList";
 
 const mockPosts = [
     {
       id: "1",
+      name: "도토리식당",
+      imageUrl: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9fauto=format&fit=crop&w=800&q=80",
+      address1: "서울시 송파구",
+      originalHourlyPay: 10000,
+      link: "/notices/1",
       hourlyPay: 15000,
       startsAt: "2023-06-02T15:00:00.000Z",
       workhour: 3,
       closed: true,
-      name: "도토리식당",
-      address1: "서울시 송파구",
-      imageUrl: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80",
-      originalHourlyPay: 10000,
-      link: "/notices/1",
     },
     {
       id: "2",
+      name: "카페 블루베리",
+      imageUrl:"https://images.unsplash.com/photo-1627308595229-7830a5c91f9fauto=format&fit=crop&w=800&q=80",
+      address1: "서울시 마포구",
+      originalHourlyPay: 11000,
+      link: "/notices/2",
       hourlyPay: 13000,
       startsAt: "2026-06-03T10:00:00.000Z",
       workhour: 4,
       closed: false,
-      name: "카페 블루베리",
-      address1: "서울시 마포구",
-      imageUrl:"https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80",
-      originalHourlyPay: 11000,
-      link: "/notices/2",
     },
     {
       id: "3",
+      name: "야식이네 치킨",
+      imageUrl: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80",
+      address1: "서울시 관악구",
+      originalHourlyPay: 10000,
+      link: "/notices/3",
       hourlyPay: 12000,
       startsAt: "2026-06-05T18:30:00.000Z",
       workhour: 5,
       closed: false,
-      name: "야식이네 치킨",
-      address1: "서울시 관악구",
-      imageUrl: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80",
-      originalHourlyPay: 10000,
-      link: "/notices/3",
     },
     ...
   ];
 
-<Post posts={posts} />
+<PostList posts={posts} />

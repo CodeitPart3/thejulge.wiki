@@ -6,7 +6,6 @@
 
 | Props 이름 | 타입 | 기본값 | 설명 |
 |-----|-----|-----|-----|
-| `as` | `"input" \| "textarea"`(optional) | `"input"` | 브라우저에 렌더링 될 요소를 지정 |
 | `label` | `string` (optional) | ❌ | `as`요소와 함께 렌더링할 `label`요소의 값을 전달 |
 | `prefix` | `ReactNode`(optional) | ❌ | `as` 요소 앞에 렌더링 할 요소를 전달 |
 | `postfix` | `ReactNode`(optional) | ❌ | `as` 요소 뒤에 렌더링 할 요소를 전달 |

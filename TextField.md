@@ -1,5 +1,3 @@
-# TextField
-
 `TextField.Input`, `TextField.Textarea`로 사용하는 컴포넌트입니다.
 
 ## Props

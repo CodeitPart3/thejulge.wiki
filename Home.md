@@ -7,7 +7,7 @@ Welcome to the thejulge wiki!
  - ✅ [[TextField]]
  - [[Select]]
  - ✅ [[Post]]
- - [[PostList]]
+ - ✅ [[PostList]]
  - [[PostCard]]
  - [[Modal]]
  - [[Toast]]

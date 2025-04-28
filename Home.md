@@ -5,7 +5,7 @@ Welcome to the thejulge wiki!
  - ✅ [[Pagination]]
  - ✅ [[Button]]
  - ✅ [[TextField]]
- - [[Select]]
+ - ✅ [[Select]]
  - ✅ [[Post]]
  - ✅ [[PostList]]
  - [[PostCard]]

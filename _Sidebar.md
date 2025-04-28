@@ -8,7 +8,7 @@
  - ✅ [[TextField]]
  - [[Select]]
  - ✅ [[Post]]
- - [[PostList]]
+ - ✅ [[PostList]]
  - [[PostCard]]
  - [[Modal]]
  - [[Toast]]

@@ -18,7 +18,7 @@
 | `workhour` | number (optional) |  ❌  | 근무 시간 (단위: 시간) |
 | `isShopInfo` | boolean (optional) |  `false`  | 가게 소개 카드 여부 (`true`면 시급 대신 가게명 표시) |
 | `backgroundColor` | string (optional) | `#ffffff` | 카드 배경색 |
-| `children` | React.ReactNode (optional) |  `null`  | 카드 하단에 버튼 등 추가 렌더링 |
+| `buttons` | React.ReactNode (optional) |  `null`  | 카드 하단에 버튼 등 추가 렌더링 |
 
 ---
 
@@ -42,21 +42,24 @@
 <img width="351" src="https://github.com/user-attachments/assets/5d16f98d-0709-42f9-8a8e-e8d6c7fc1e74"/>
 
 ```tsx
-        <ShopCard
-          isShopInfo={true}
-          name="도토리 식당"
-          imageUrl="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80"
-          address1="서울시 성북구"
-          description="알바하기 좋은 나무그늘과 라떼맛집! 같이 알바해줄 귀여운 라떼 한입 정도의 쉬운 편에 속하는 가게입니다."
-          backgroundColor="bg-red-10"
-        >
-          <Button variant="white" fullWidth className="py-[14px]">
-            편집하기
-          </Button>
-          <Button fullWidth className="py-[14px]">
-            공고 등록하기
-          </Button>
-        </ShopCard>
+      <ShopCard
+        isShopInfo={true}
+        name="도토리 식당"
+        imageUrl="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80"
+        address1="서울시 성북구"
+        description="알바하기 좋은 나무그늘과 라떼맛집! 같이 알바해줄 귀여운 라떼 한입 정도의 쉬운 편에 속하는 가게입니다."
+        backgroundColor="bg-red-10"
+        buttons={
+          <>
+            <Button variant="white" fullWidth className="py-[14px]">
+              편집하기
+            </Button>
+            <Button fullWidth className="py-[14px]">
+              공고 등록하기
+            </Button>
+          </>
+        }
+      ></ShopCard>
 ```
 
 ### 일반 공고 카드 (`isShopInfo = false`)
@@ -64,21 +67,24 @@
 <img width="964" src="https://github.com/user-attachments/assets/165c1f1a-8580-413f-9921-6491e6884f79"/>
 
 ```tsx
-        <ShopCard
-          isShopInfo={false}
-          name="도토리 식당"
-          imageUrl="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80"
-          address1="서울시 송파구"
-          description="알바하기 편한 너구리네 라면집! 라면 올려두고 끓이기만 하면 되어서 쉬운 편에 속하는 가게입니다."
-          hourlyPay={15000}
-          originalHourlyPay={10000}
-          startsAt="2023-01-02T15:00:00"
-          workhour={3}
-        >
-          <Button fullWidth className="py-[14px]">
-            신청하기
-          </Button>
-        </ShopCard>
+      <ShopCard
+        isShopInfo={false}
+        name="도토리 식당"
+        imageUrl="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=800&q=80"
+        address1="서울시 송파구"
+        description="알바하기 편한 너구리네 라면집!\n라면 올려두고 끓이기만 하면 되어서 쉬운 편에 속하는 가게입니다."
+        hourlyPay={15000}
+        originalHourlyPay={10000}
+        startsAt="2023-01-02T15:00:00"
+        workhour={3}
+        buttons={
+          <>
+            <Button fullWidth className="py-[14px]">
+              신청하기
+            </Button>
+          </>
+        }
+      ></ShopCard>
 ```
 
 

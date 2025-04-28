@@ -9,27 +9,27 @@
 | 이름        | 타입       | 기본값 | 설명                              |
 |-------------|------------|------|-----------------------------------|
 | `label`     | string |❌   | 표시할 텍스트                     |
-| `className` | string (optional)   | ❌    | 추가 커스텀 스타일 클래스 (선택)  |
+| `onClose` | function (optional)   | ❌    | 닫기 버튼 클릭 시 실행할 함수 (선택)   |
 
 ---
 
 ## 🎨 렌더링 형태
 
 - 텍스트가 담긴 작은 박스 형태로 표시됩니다.
-
+- 필요 시 닫기 버튼을 클릭하여 알림을 수동으로 닫을 수 있습니다.
 ---
 
 
 
 ## 🧾 사용 예시
-<img src="https://github.com/user-attachments/assets/cac019e7-c6cd-4c54-bda9-1c3fdcbfb6bc"/>
+<img src="https://github.com/user-attachments/assets/753f9850-4bbe-40a6-9fca-dbb2f15a11a9"/>
 
 ```tsx
 function Page() {
+import { useToastStore } from "@/hooks/useToastStore";
   const { showToast } = useToastStore();
-
   const handleToastClick = () => {
-    showToast("거절합니다."); 
+    showToast("토스트"); 
   };
   return (
     <div>

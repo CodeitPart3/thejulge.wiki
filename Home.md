@@ -1,12 +1,12 @@
 Welcome to the thejulge wiki!
 
 ## Components
- - [[Table]]
- - [[Pagination]]
+ - ✅ [[Table]]
+ - ✅ [[Pagination]]
  - ✅ [[Button]]
  - ✅ [[TextField]]
  - [[Select]]
- - [[Post]]
+ - ✅ [[Post]]
  - [[PostList]]
  - [[PostCard]]
  - [[Modal]]

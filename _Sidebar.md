@@ -6,7 +6,7 @@
  - ✅ [[Pagination]]
  - ✅ [[Button]]
  - ✅ [[TextField]]
- - [[Select]]
+ - ✅ [[Select]]
  - ✅ [[Post]]
  - ✅ [[PostList]]
  - [[PostCard]]

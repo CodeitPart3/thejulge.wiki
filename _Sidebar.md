@@ -2,12 +2,12 @@
 
 # 📁 Components
 
- - [[Table]]
- - [[Pagination]]
+ - ✅ [[Table]]
+ - ✅ [[Pagination]]
  - ✅ [[Button]]
  - ✅ [[TextField]]
  - [[Select]]
- - [[Post]]
+ - ✅ [[Post]]
  - [[PostList]]
  - [[PostCard]]
  - [[Modal]]

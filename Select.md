@@ -86,25 +86,6 @@ const options = [
 ```
 ![image](https://github.com/user-attachments/assets/b0d8160a-b5e7-4808-81a0-f695ec7e4de7)
 
-### 가로 길이 지정
-```tsx
-<Select
-  width={200}
-  placeholder="선택하세요"
-  options={options}
-  value={selectedValue6}
-  onValueChange={setSelectedValue6}
-/>
-<Select
-  width={400}
-  placeholder="선택하세요"
-  options={options}
-  value={selectedValue7}
-  onValueChange={setSelectedValue7}
-/>
-```
-![image](https://github.com/user-attachments/assets/0db5e75e-4565-4d66-ab51-8baf9865cf2b)
-
 ### fullWidth 적용
 ```tsx
 <Select
@@ -148,7 +129,7 @@ export default function Example() {
       options={seoulDistrictOptions}
       value={selectedAddress}
       onValueChange={setSelectedAddress}
-      width={472}
+      className="w-[472px]"
     />
   )
 }

@@ -2,8 +2,6 @@
 
 ## Props
 
-### `Table<T>`
-
 | Props 이름 | 타입 | 기본값 | 설명 |
 |-----|-----|-----|-----|
 | `description` | `string` (optional) | ❌ | 버튼 위의 설명 글을 전달 |

@@ -12,4 +12,4 @@ Welcome to the thejulge wiki!
  - [[Modal]]
  - ✅ [[Toast]]
  - [[Dropdown]]
- - [[EmptyStateCard]]
+ - ✅ [[EmptyStateCard]]

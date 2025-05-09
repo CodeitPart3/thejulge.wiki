@@ -9,7 +9,7 @@ Welcome to the thejulge wiki!
  - ✅ [[Post]]
  - ✅ [[PostList]]
  - ✅ [[PostCard]]
- - [[Modal]]
+ - ✅ [[Modal]]
  - ✅ [[Toast]]
  - [[Dropdown]]
  - ✅ [[EmptyStateCard]]

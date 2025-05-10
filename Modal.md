@@ -50,6 +50,9 @@
 | `cancelText` | `string` | 취소 버튼 텍스트 |
 | `confirmText` | `string` | 확인 버튼 텍스트 |
 
+### ✅ iconType: "check" 예시
+![스크린샷 2025-05-10 21 53 49](https://github.com/user-attachments/assets/28ba7d74-d5d4-4efe-813c-d19b6d42210c)
+
 ---
 
 ## 3. Modal (Portal)

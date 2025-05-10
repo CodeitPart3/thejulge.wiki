@@ -12,5 +12,5 @@
  - ✅ [[PostCard]]
  - ✅ [[Modal]]
  - ✅ [[Toast]]
- - [[Dropdown]]
+ - ✅ [[Dropdown]]
  - ✅ [[EmptyStateCard]]

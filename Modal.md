@@ -1,5 +1,6 @@
 
-### 프로젝트에서 사용하는 공통 모달(`AlertModalLayout`, `ConfirmModalLayout`, `Modal`)에 대한 가이드 문서
+### 프로젝트에서 사용하는 공통 모달
+### `AlertModalLayout`, `ConfirmModalLayout`, `Modal`에 대한 가이드 문서
 
 ## 공통 특징
 

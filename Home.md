@@ -11,5 +11,5 @@ Welcome to the thejulge wiki!
  - ✅ [[PostCard]]
  - ✅ [[Modal]]
  - ✅ [[Toast]]
- - [[Dropdown]]
+ - ✅ [[Dropdown]]
  - ✅ [[EmptyStateCard]]

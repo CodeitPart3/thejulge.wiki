@@ -10,7 +10,7 @@
  - ✅ [[Post]]
  - ✅ [[PostList]]
  - ✅ [[PostCard]]
- - [[Modal]]
+ - ✅ [[Modal]]
  - ✅ [[Toast]]
  - [[Dropdown]]
  - ✅ [[EmptyStateCard]]

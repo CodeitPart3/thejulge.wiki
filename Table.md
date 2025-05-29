@@ -31,7 +31,7 @@
 
 ## UI 테스트
 
-### `TextField.Input`
+### `Table 반응형`
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/b5891896-4374-4e81-94cf-93361dcaa109" />
 
 ## 사용 예시
